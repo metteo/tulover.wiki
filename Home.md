@@ -52,7 +52,7 @@ Account {
 Transfer {
 	UUID id
 	Date createdAt
-	List&lt;Split> splits
+	List<Split> splits
 }
 ```
 ```
